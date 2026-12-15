@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1392,
+							"texid": 0
+						}
+					],
 					"name": "foot",
 					"polys": 1392,
 					"verts": 730
@@ -35,6 +41,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 144,
+							"texid": 1
+						}, 
+						{
+							"polys": 1054,
+							"texid": 2
+						}, 
+						{
+							"polys": 1078,
+							"texid": 3
+						}
+					],
 					"name": "helmet",
 					"polys": 2276,
 					"verts": 1196
@@ -45,6 +65,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 84,
+							"texid": 4
+						}, 
+						{
+							"polys": 3276,
+							"texid": 5
+						}
+					],
 					"name": "body",
 					"polys": 3360,
 					"verts": 1785
@@ -55,6 +85,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2452,
+							"texid": 6
+						}
+					],
 					"name": "phukien",
 					"polys": 2452,
 					"verts": 1357

@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 218,
+							"texid": 0
+						}
+					],
 					"name": "blackt",
 					"polys": 218,
 					"verts": 138

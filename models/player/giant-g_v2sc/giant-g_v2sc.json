@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 912,
+							"texid": 0
+						}
+					],
 					"name": "irongiant",
 					"polys": 912,
 					"verts": 577

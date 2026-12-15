@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 964,
+							"texid": 0
+						}, 
+						{
+							"polys": 308,
+							"texid": 1
+						}, 
+						{
+							"polys": 2308,
+							"texid": 2
+						}, 
+						{
+							"polys": 1276,
+							"texid": 3
+						}, 
+						{
+							"polys": 1138,
+							"texid": 4
+						}, 
+						{
+							"polys": 384,
+							"texid": 5
+						}
+					],
 					"name": "anbuc",
 					"polys": 6378,
 					"verts": 2037

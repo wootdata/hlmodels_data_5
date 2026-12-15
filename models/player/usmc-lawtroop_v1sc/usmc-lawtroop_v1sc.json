@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 222,
+							"texid": 0
+						}, 
+						{
+							"polys": 62,
+							"texid": 1
+						}, 
+						{
+							"polys": 58,
+							"texid": 2
+						}, 
+						{
+							"polys": 128,
+							"texid": 3
+						}, 
+						{
+							"polys": 224,
+							"texid": 4
+						}, 
+						{
+							"polys": 636,
+							"texid": 5
+						}
+					],
 					"name": "usmc-lawtroop_reference",
 					"polys": 1330,
 					"verts": 716

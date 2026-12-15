@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 292,
+							"texid": 0
+						}, 
+						{
+							"polys": 42,
+							"texid": 1
+						}, 
+						{
+							"polys": 268,
+							"texid": 2
+						}, 
+						{
+							"polys": 468,
+							"texid": 3
+						}, 
+						{
+							"polys": 138,
+							"texid": 4
+						}, 
+						{
+							"polys": 336,
+							"texid": 5
+						}
+					],
 					"name": "mercenary",
 					"polys": 1544,
 					"verts": 813

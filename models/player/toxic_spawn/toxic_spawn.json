@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 636,
+							"texid": 0
+						}
+					],
 					"name": "../dmatch/lowcount/spawn/spawn",
 					"polys": 636,
 					"verts": 411

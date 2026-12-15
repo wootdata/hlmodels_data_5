@@ -20,11 +20,43 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 320,
+							"texid": 0
+						}, 
+						{
+							"polys": 338,
+							"texid": 1
+						}, 
+						{
+							"polys": 96,
+							"texid": 2
+						}, 
+						{
+							"polys": 28,
+							"texid": 3
+						}
+					],
 					"name": "lbarney_reference",
 					"polys": 782,
 					"verts": 362
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 512,
+							"texid": 1
+						}, 
+						{
+							"polys": 153,
+							"texid": 2
+						}, 
+						{
+							"polys": 40,
+							"texid": 3
+						}
+					],
 					"name": "barney_reference",
 					"polys": 705,
 					"verts": 365

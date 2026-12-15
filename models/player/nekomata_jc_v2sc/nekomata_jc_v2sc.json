@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 324,
+							"texid": 0
+						}
+					],
 					"name": "dualtail",
 					"polys": 324,
 					"verts": 169
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 100,
+							"texid": 1
+						}, 
+						{
+							"polys": 896,
+							"texid": 2
+						}
+					],
 					"name": "nekorodriges",
 					"polys": 996,
 					"verts": 525
@@ -45,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 701,
+							"texid": 3
+						}, 
+						{
+							"polys": 512,
+							"texid": 0
+						}
+					],
 					"name": "nekohead",
 					"polys": 1213,
 					"verts": 672

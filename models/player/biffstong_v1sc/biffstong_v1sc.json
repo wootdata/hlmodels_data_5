@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 566,
+							"texid": 0
+						}
+					],
 					"name": "biffstong",
 					"polys": 566,
 					"verts": 289

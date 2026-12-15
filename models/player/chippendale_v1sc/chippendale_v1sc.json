@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 98,
+							"texid": 0
+						}, 
+						{
+							"polys": 136,
+							"texid": 1
+						}, 
+						{
+							"polys": 80,
+							"texid": 2
+						}, 
+						{
+							"polys": 82,
+							"texid": 3
+						}, 
+						{
+							"polys": 54,
+							"texid": 4
+						}, 
+						{
+							"polys": 6,
+							"texid": 5
+						}, 
+						{
+							"polys": 12,
+							"texid": 6
+						}, 
+						{
+							"polys": 166,
+							"texid": 7
+						}
+					],
 					"name": "nypdcop",
 					"polys": 634,
 					"verts": 378

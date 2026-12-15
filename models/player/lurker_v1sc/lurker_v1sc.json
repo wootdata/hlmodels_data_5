@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2808,
+							"texid": 0
+						}
+					],
 					"name": "Lurker1",
 					"polys": 2808,
 					"verts": 1487
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1573,
+							"texid": 0
+						}, 
+						{
+							"polys": 1048,
+							"texid": 1
+						}
+					],
 					"name": "Lurker2",
 					"polys": 2621,
 					"verts": 1340

@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 96,
+							"texid": 0
+						}, 
+						{
+							"polys": 164,
+							"texid": 1
+						}, 
+						{
+							"polys": 96,
+							"texid": 2
+						}
+					],
 					"name": "DM_Gordon_Head1",
 					"polys": 356,
 					"verts": 215
@@ -35,6 +49,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 176,
+							"texid": 3
+						}, 
+						{
+							"polys": 36,
+							"texid": 4
+						}, 
+						{
+							"polys": 177,
+							"texid": 5
+						}, 
+						{
+							"polys": 368,
+							"texid": 6
+						}
+					],
 					"name": "uboa_gear",
 					"polys": 757,
 					"verts": 421
@@ -45,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2,
+							"texid": 7
+						}
+					],
 					"name": "guti",
 					"polys": 2,
 					"verts": 1

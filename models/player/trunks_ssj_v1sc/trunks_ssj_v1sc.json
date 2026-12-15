@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 184,
+							"texid": 0
+						}, 
+						{
+							"polys": 4,
+							"texid": 1
+						}, 
+						{
+							"polys": 940,
+							"texid": 2
+						}, 
+						{
+							"polys": 1832,
+							"texid": 3
+						}
+					],
 					"name": "trunks",
 					"polys": 2960,
 					"verts": 1580
@@ -35,6 +53,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 644,
+							"texid": 4
+						}, 
+						{
+							"polys": 280,
+							"texid": 5
+						}, 
+						{
+							"polys": 70,
+							"texid": 6
+						}, 
+						{
+							"polys": 224,
+							"texid": 7
+						}
+					],
 					"name": "espada",
 					"polys": 1218,
 					"verts": 666

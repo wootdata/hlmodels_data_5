@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 450,
+							"texid": 0
+						}, 
+						{
+							"polys": 718,
+							"texid": 1
+						}, 
+						{
+							"polys": 1154,
+							"texid": 2
+						}
+					],
 					"name": "JoKeBoT",
 					"polys": 2322,
 					"verts": 1429

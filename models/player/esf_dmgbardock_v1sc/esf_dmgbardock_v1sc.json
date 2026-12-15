@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 454,
+							"texid": 0
+						}, 
+						{
+							"polys": 649,
+							"texid": 1
+						}, 
+						{
+							"polys": 478,
+							"texid": 2
+						}, 
+						{
+							"polys": 16,
+							"texid": 3
+						}
+					],
 					"name": "bardock",
 					"polys": 1597,
 					"verts": 819

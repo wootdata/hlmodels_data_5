@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3145,
+							"texid": 0
+						}
+					],
 					"name": "ctg_buff21s2_1",
 					"polys": 3145,
 					"verts": 1776
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 878,
+							"texid": 0
+						}
+					],
 					"name": "ctg_buff21s2_2",
 					"polys": 878,
 					"verts": 459

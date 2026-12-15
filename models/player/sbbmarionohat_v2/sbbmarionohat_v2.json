@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 996,
+							"texid": 0
+						}, 
+						{
+							"polys": 498,
+							"texid": 1
+						}
+					],
 					"name": "Mario1",
 					"polys": 1494,
 					"verts": 800
@@ -30,6 +40,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 125,
+							"texid": 0
+						}, 
+						{
+							"polys": 1581,
+							"texid": 1
+						}
+					],
 					"name": "Mario2",
 					"polys": 1706,
 					"verts": 942
@@ -40,6 +60,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 528,
+							"texid": 1
+						}, 
+						{
+							"polys": 76,
+							"texid": 2
+						}
+					],
 					"name": "Mario3",
 					"polys": 604,
 					"verts": 355
@@ -50,6 +80,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 931,
+							"texid": 1
+						}
+					],
 					"name": "Mario4",
 					"polys": 931,
 					"verts": 528
@@ -60,6 +96,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 713,
+							"texid": 0
+						}
+					],
 					"name": "Mario6",
 					"polys": 713,
 					"verts": 382

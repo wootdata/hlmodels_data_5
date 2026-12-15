@@ -20,6 +20,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 238,
+							"texid": 0
+						}, 
+						{
+							"polys": 500,
+							"texid": 1
+						}, 
+						{
+							"polys": 617,
+							"texid": 2
+						}, 
+						{
+							"polys": 244,
+							"texid": 3
+						}, 
+						{
+							"polys": 301,
+							"texid": 4
+						}, 
+						{
+							"polys": 586,
+							"texid": 5
+						}
+					],
 					"name": "GORDON_HEV_BODY",
 					"polys": 2486,
 					"verts": 1257
@@ -30,11 +56,47 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 414,
+							"texid": 6
+						}, 
+						{
+							"polys": 1516,
+							"texid": 7
+						}, 
+						{
+							"polys": 560,
+							"texid": 8
+						}, 
+						{
+							"polys": 267,
+							"texid": 9
+						}, 
+						{
+							"polys": 32,
+							"texid": 10
+						}
+					],
 					"name": "GORDON_HEAD",
 					"polys": 2789,
 					"verts": 1465
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 248,
+							"texid": 6
+						}, 
+						{
+							"polys": 129,
+							"texid": 11
+						}, 
+						{
+							"polys": 22,
+							"texid": 12
+						}
+					],
 					"name": "GORDON_HEV_HELMET",
 					"polys": 399,
 					"verts": 212

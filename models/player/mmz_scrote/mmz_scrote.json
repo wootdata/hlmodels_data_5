@@ -20,6 +20,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 140,
+							"texid": 0
+						}, 
+						{
+							"polys": 272,
+							"texid": 1
+						}, 
+						{
+							"polys": 48,
+							"texid": 2
+						}, 
+						{
+							"polys": 50,
+							"texid": 3
+						}, 
+						{
+							"polys": 244,
+							"texid": 4
+						}
+					],
 					"name": "template_gign",
 					"polys": 754,
 					"verts": 410
@@ -30,11 +52,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 52,
+							"texid": 5
+						}
+					],
 					"name": "template_gsg9_pack",
 					"polys": 52,
 					"verts": 24

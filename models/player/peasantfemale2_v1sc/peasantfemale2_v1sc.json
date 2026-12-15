@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 997,
+							"texid": 0
+						}, 
+						{
+							"polys": 18,
+							"texid": 1
+						}, 
+						{
+							"polys": 774,
+							"texid": 2
+						}, 
+						{
+							"polys": 6,
+							"texid": 3
+						}, 
+						{
+							"polys": 472,
+							"texid": 4
+						}, 
+						{
+							"polys": 184,
+							"texid": 5
+						}, 
+						{
+							"polys": 310,
+							"texid": 6
+						}, 
+						{
+							"polys": 126,
+							"texid": 7
+						}
+					],
 					"name": "ref_peasantfemale2",
 					"polys": 2887,
 					"verts": 1509

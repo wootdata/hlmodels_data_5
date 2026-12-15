@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 394,
+							"texid": 0
+						}, 
+						{
+							"polys": 88,
+							"texid": 1
+						}, 
+						{
+							"polys": 258,
+							"texid": 2
+						}, 
+						{
+							"polys": 813,
+							"texid": 3
+						}
+					],
 					"name": "PanteraDelCallao",
 					"polys": 1553,
 					"verts": 871

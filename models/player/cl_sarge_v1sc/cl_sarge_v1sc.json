@@ -25,6 +25,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 117,
+							"texid": 0
+						}, 
+						{
+							"polys": 56,
+							"texid": 1
+						}, 
+						{
+							"polys": 18,
+							"texid": 2
+						}, 
+						{
+							"polys": 135,
+							"texid": 3
+						}, 
+						{
+							"polys": 25,
+							"texid": 4
+						}, 
+						{
+							"polys": 116,
+							"texid": 5
+						}, 
+						{
+							"polys": 12,
+							"texid": 6
+						}, 
+						{
+							"polys": 40,
+							"texid": 7
+						}, 
+						{
+							"polys": 76,
+							"texid": 8
+						}, 
+						{
+							"polys": 8,
+							"texid": 9
+						}, 
+						{
+							"polys": 4,
+							"texid": 10
+						}
+					],
 					"name": "clsarge",
 					"polys": 607,
 					"verts": 325

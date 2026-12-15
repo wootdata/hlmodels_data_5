@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3447,
+							"texid": 0
+						}, 
+						{
+							"polys": 50,
+							"texid": 1
+						}
+					],
 					"name": "body",
 					"polys": 3497,
 					"verts": 1763
@@ -30,6 +40,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1960,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 1960,
 					"verts": 994
@@ -40,6 +56,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 636,
+							"texid": 1
+						}
+					],
 					"name": "face",
 					"polys": 636,
 					"verts": 338
@@ -50,6 +72,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1964,
+							"texid": 2
+						}
+					],
 					"name": "hair1",
 					"polys": 1964,
 					"verts": 466
@@ -60,6 +88,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 914,
+							"texid": 2
+						}
+					],
 					"name": "hair2",
 					"polys": 914,
 					"verts": 446
@@ -70,6 +104,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 720,
+							"texid": 3
+						}, 
+						{
+							"polys": 178,
+							"texid": 4
+						}
+					],
 					"name": "op1",
 					"polys": 898,
 					"verts": 307
@@ -80,6 +124,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1142,
+							"texid": 5
+						}
+					],
 					"name": "op2",
 					"polys": 1142,
 					"verts": 612
@@ -90,6 +140,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 908,
+							"texid": 4
+						}, 
+						{
+							"polys": 208,
+							"texid": 0
+						}
+					],
 					"name": "op3",
 					"polys": 1116,
 					"verts": 604
@@ -100,6 +160,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 788,
+							"texid": 6
+						}
+					],
 					"name": "op4",
 					"polys": 788,
 					"verts": 472
@@ -110,6 +176,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3292,
+							"texid": 5
+						}
+					],
 					"name": "op5",
 					"polys": 3292,
 					"verts": 1616

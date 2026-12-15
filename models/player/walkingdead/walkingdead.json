@@ -10,11 +10,55 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 138,
+							"texid": 0
+						}, 
+						{
+							"polys": 332,
+							"texid": 1
+						}, 
+						{
+							"polys": 66,
+							"texid": 2
+						}, 
+						{
+							"polys": 22,
+							"texid": 3
+						}, 
+						{
+							"polys": 183,
+							"texid": 4
+						}, 
+						{
+							"polys": 32,
+							"texid": 5
+						}, 
+						{
+							"polys": 188,
+							"texid": 6
+						}
+					],
 					"name": "body_player",
 					"polys": 961,
 					"verts": 519
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 941,
+							"texid": 7
+						}, 
+						{
+							"polys": 292,
+							"texid": 8
+						}, 
+						{
+							"polys": 160,
+							"texid": 9
+						}
+					],
 					"name": "body_skeleton",
 					"polys": 1393,
 					"verts": 790
@@ -25,16 +69,29 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 289,
+							"texid": 10
+						}
+					],
 					"name": "body_head",
 					"polys": 289,
 					"verts": 150
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 330,
+							"texid": 11
+						}
+					],
 					"name": "body_no_head",
 					"polys": 330,
 					"verts": 194
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0

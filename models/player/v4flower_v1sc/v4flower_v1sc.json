@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2036,
+							"texid": 0
+						}, 
+						{
+							"polys": 1524,
+							"texid": 1
+						}
+					],
 					"name": "Arm_Main",
 					"polys": 3560,
 					"verts": 1820
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2342,
+							"texid": 2
+						}
+					],
 					"name": "Boot_L",
 					"polys": 2342,
 					"verts": 1320
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2346,
+							"texid": 2
+						}
+					],
 					"name": "Boot_R",
 					"polys": 2346,
 					"verts": 1323
@@ -55,6 +77,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 261,
+							"texid": 3
+						}, 
+						{
+							"polys": 2623,
+							"texid": 4
+						}, 
+						{
+							"polys": 4,
+							"texid": 5
+						}
+					],
 					"name": "Hair_Extra",
 					"polys": 2888,
 					"verts": 1496
@@ -65,6 +101,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1708,
+							"texid": 4
+						}
+					],
 					"name": "Hair_Lower",
 					"polys": 1708,
 					"verts": 895
@@ -75,6 +117,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3793,
+							"texid": 4
+						}
+					],
 					"name": "Hair_Main",
 					"polys": 3793,
 					"verts": 1968
@@ -85,6 +133,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1282,
+							"texid": 0
+						}, 
+						{
+							"polys": 672,
+							"texid": 1
+						}
+					],
 					"name": "Hand_L",
 					"polys": 1954,
 					"verts": 984
@@ -95,6 +153,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2089,
+							"texid": 6
+						}, 
+						{
+							"polys": 778,
+							"texid": 3
+						}
+					],
 					"name": "Head_L",
 					"polys": 2867,
 					"verts": 1517
@@ -105,6 +173,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2085,
+							"texid": 6
+						}, 
+						{
+							"polys": 785,
+							"texid": 3
+						}
+					],
 					"name": "Head_R",
 					"polys": 2870,
 					"verts": 1519
@@ -115,6 +193,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2664,
+							"texid": 5
+						}, 
+						{
+							"polys": 24,
+							"texid": 7
+						}
+					],
 					"name": "Jacket",
 					"polys": 2688,
 					"verts": 1449
@@ -125,6 +213,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 512,
+							"texid": 0
+						}, 
+						{
+							"polys": 1294,
+							"texid": 8
+						}, 
+						{
+							"polys": 287,
+							"texid": 1
+						}
+					],
 					"name": "Legs",
 					"polys": 2093,
 					"verts": 1163
@@ -135,6 +237,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 64,
+							"texid": 0
+						}, 
+						{
+							"polys": 982,
+							"texid": 7
+						}, 
+						{
+							"polys": 128,
+							"texid": 9
+						}, 
+						{
+							"polys": 368,
+							"texid": 1
+						}
+					],
 					"name": "Shirt&Collar",
 					"polys": 1542,
 					"verts": 838

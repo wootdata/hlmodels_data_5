@@ -20,6 +20,96 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 128,
+							"texid": 0
+						}, 
+						{
+							"polys": 212,
+							"texid": 1
+						}, 
+						{
+							"polys": 132,
+							"texid": 2
+						}, 
+						{
+							"polys": 100,
+							"texid": 3
+						}, 
+						{
+							"polys": 8,
+							"texid": 4
+						}, 
+						{
+							"polys": 54,
+							"texid": 5
+						}, 
+						{
+							"polys": 20,
+							"texid": 6
+						}, 
+						{
+							"polys": 23,
+							"texid": 7
+						}, 
+						{
+							"polys": 31,
+							"texid": 8
+						}, 
+						{
+							"polys": 43,
+							"texid": 9
+						}, 
+						{
+							"polys": 74,
+							"texid": 10
+						}, 
+						{
+							"polys": 49,
+							"texid": 11
+						}, 
+						{
+							"polys": 11,
+							"texid": 12
+						}, 
+						{
+							"polys": 32,
+							"texid": 13
+						}, 
+						{
+							"polys": 311,
+							"texid": 14
+						}, 
+						{
+							"polys": 117,
+							"texid": 15
+						}, 
+						{
+							"polys": 68,
+							"texid": 16
+						}, 
+						{
+							"polys": 56,
+							"texid": 17
+						}, 
+						{
+							"polys": 113,
+							"texid": 18
+						}, 
+						{
+							"polys": 66,
+							"texid": 19
+						}, 
+						{
+							"polys": 132,
+							"texid": 20
+						}, 
+						{
+							"polys": 108,
+							"texid": 21
+						}
+					],
 					"name": "Tengu_Ref",
 					"polys": 1888,
 					"verts": 1047
@@ -30,6 +120,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 16,
+							"texid": 22
+						}
+					],
 					"name": "glasses_Ref",
 					"polys": 16,
 					"verts": 16

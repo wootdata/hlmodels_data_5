@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1422,
+							"texid": 0
+						}
+					],
 					"name": "Hunk4",
 					"polys": 1422,
 					"verts": 741

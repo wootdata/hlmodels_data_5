@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1448,
+							"texid": 0
+						}
+					],
 					"name": "grunt(reference)",
 					"polys": 1448,
 					"verts": 806
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 516,
+							"texid": 1
+						}
+					],
 					"name": "bodyy",
 					"polys": 516,
 					"verts": 302
@@ -40,21 +52,53 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1696,
+							"texid": 2
+						}, 
+						{
+							"polys": 319,
+							"texid": 3
+						}
+					],
 					"name": "head2",
 					"polys": 2015,
 					"verts": 1069
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 582,
+							"texid": 4
+						}
+					],
 					"name": "head",
 					"polys": 582,
 					"verts": 334
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 1696,
+							"texid": 2
+						}, 
+						{
+							"polys": 319,
+							"texid": 3
+						}
+					],
 					"name": "head2",
 					"polys": 2015,
 					"verts": 1069
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 582,
+							"texid": 4
+						}
+					],
 					"name": "head",
 					"polys": 582,
 					"verts": 334

@@ -25,6 +25,68 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 212,
+							"texid": 0
+						}, 
+						{
+							"polys": 50,
+							"texid": 1
+						}, 
+						{
+							"polys": 24,
+							"texid": 2
+						}, 
+						{
+							"polys": 12,
+							"texid": 3
+						}, 
+						{
+							"polys": 110,
+							"texid": 4
+						}, 
+						{
+							"polys": 12,
+							"texid": 5
+						}, 
+						{
+							"polys": 20,
+							"texid": 6
+						}, 
+						{
+							"polys": 59,
+							"texid": 7
+						}, 
+						{
+							"polys": 6,
+							"texid": 8
+						}, 
+						{
+							"polys": 8,
+							"texid": 9
+						}, 
+						{
+							"polys": 38,
+							"texid": 10
+						}, 
+						{
+							"polys": 40,
+							"texid": 11
+						}, 
+						{
+							"polys": 44,
+							"texid": 12
+						}, 
+						{
+							"polys": 70,
+							"texid": 13
+						}, 
+						{
+							"polys": 4,
+							"texid": 14
+						}
+					],
 					"name": "clbarn",
 					"polys": 709,
 					"verts": 382

@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 485,
+							"texid": 0
+						}, 
+						{
+							"polys": 520,
+							"texid": 1
+						}
+					],
 					"name": "kitkat(reference)",
 					"polys": 1005,
 					"verts": 547

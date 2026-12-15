@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 556,
+							"texid": 0
+						}
+					],
 					"name": "../dmatch/lowcount/baboon/baboon(reference)",
 					"polys": 556,
 					"verts": 280

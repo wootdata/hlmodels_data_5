@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 601,
+							"texid": 0
+						}, 
+						{
+							"polys": 434,
+							"texid": 1
+						}, 
+						{
+							"polys": 1174,
+							"texid": 2
+						}, 
+						{
+							"polys": 73,
+							"texid": 3
+						}
+					],
 					"name": "nicola",
 					"polys": 2282,
 					"verts": 1332

@@ -4,11 +4,47 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 0
+						}, 
+						{
+							"polys": 75,
+							"texid": 1
+						}, 
+						{
+							"polys": 754,
+							"texid": 2
+						}, 
+						{
+							"polys": 243,
+							"texid": 3
+						}
+					],
 					"name": "orbb",
 					"polys": 1084,
 					"verts": 609
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 0
+						}, 
+						{
+							"polys": 75,
+							"texid": 1
+						}, 
+						{
+							"polys": 754,
+							"texid": 2
+						}, 
+						{
+							"polys": 243,
+							"texid": 3
+						}
+					],
 					"name": "orbb",
 					"polys": 1084,
 					"verts": 609

@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 996,
+							"texid": 0
+						}, 
+						{
+							"polys": 48,
+							"texid": 1
+						}, 
+						{
+							"polys": 630,
+							"texid": 2
+						}, 
+						{
+							"polys": 30,
+							"texid": 3
+						}
+					],
 					"name": "nox",
 					"polys": 1704,
 					"verts": 942

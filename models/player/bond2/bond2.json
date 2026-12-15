@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 705,
+							"texid": 0
+						}, 
+						{
+							"polys": 1263,
+							"texid": 1
+						}
+					],
 					"name": "MP_MI6_tux_ref_ref",
 					"polys": 1968,
 					"verts": 998

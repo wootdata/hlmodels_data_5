@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 0
+						}
+					],
 					"name": "fix",
 					"polys": 240,
 					"verts": 126
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 956,
+							"texid": 0
+						}
+					],
 					"name": "Arms1",
 					"polys": 956,
 					"verts": 502
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2524,
+							"texid": 0
+						}
+					],
 					"name": "Clothes1",
 					"polys": 2524,
 					"verts": 1280
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2845,
+							"texid": 0
+						}
+					],
 					"name": "Clothes2",
 					"polys": 2845,
 					"verts": 1527
@@ -65,6 +89,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 454,
+							"texid": 0
+						}, 
+						{
+							"polys": 404,
+							"texid": 1
+						}, 
+						{
+							"polys": 108,
+							"texid": 2
+						}
+					],
 					"name": "Clothes3",
 					"polys": 966,
 					"verts": 532
@@ -75,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1822,
+							"texid": 0
+						}
+					],
 					"name": "Clothes4",
 					"polys": 1822,
 					"verts": 941
@@ -85,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3206,
+							"texid": 3
+						}
+					],
 					"name": "Face1",
 					"polys": 3206,
 					"verts": 1917
@@ -95,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3026,
+							"texid": 1
+						}
+					],
 					"name": "Hair1",
 					"polys": 3026,
 					"verts": 1550
@@ -105,6 +161,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2176,
+							"texid": 1
+						}
+					],
 					"name": "Hair2",
 					"polys": 2176,
 					"verts": 1106
@@ -115,6 +177,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2966,
+							"texid": 0
+						}
+					],
 					"name": "Hands1",
 					"polys": 2966,
 					"verts": 1532
@@ -125,6 +193,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1192,
+							"texid": 4
+						}
+					],
 					"name": "Face1_O",
 					"polys": 1192,
 					"verts": 658

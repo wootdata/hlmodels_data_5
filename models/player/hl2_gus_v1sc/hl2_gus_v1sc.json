@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1945,
+							"texid": 0
+						}, 
+						{
+							"polys": 1188,
+							"texid": 1
+						}
+					],
 					"name": "z_Armor_fixed",
 					"polys": 3133,
 					"verts": 1744
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 382,
+							"texid": 2
+						}
+					],
 					"name": "player",
 					"polys": 382,
 					"verts": 202
@@ -45,6 +61,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 472,
+							"texid": 3
+						}, 
+						{
+							"polys": 82,
+							"texid": 4
+						}, 
+						{
+							"polys": 456,
+							"texid": 5
+						}, 
+						{
+							"polys": 416,
+							"texid": 6
+						}, 
+						{
+							"polys": 246,
+							"texid": 7
+						}, 
+						{
+							"polys": 194,
+							"texid": 8
+						}
+					],
 					"name": "z_Rubber_fixed",
 					"polys": 1866,
 					"verts": 1086

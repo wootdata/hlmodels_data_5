@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 270,
+							"texid": 0
+						}, 
+						{
+							"polys": 72,
+							"texid": 1
+						}, 
+						{
+							"polys": 268,
+							"texid": 2
+						}, 
+						{
+							"polys": 468,
+							"texid": 3
+						}, 
+						{
+							"polys": 138,
+							"texid": 4
+						}, 
+						{
+							"polys": 400,
+							"texid": 5
+						}, 
+						{
+							"polys": 490,
+							"texid": 6
+						}, 
+						{
+							"polys": 48,
+							"texid": 7
+						}
+					],
 					"name": "mercenary",
 					"polys": 2154,
 					"verts": 1098
@@ -35,6 +69,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1590,
+							"texid": 8
+						}, 
+						{
+							"polys": 170,
+							"texid": 9
+						}
+					],
 					"name": "Knives",
 					"polys": 1760,
 					"verts": 830

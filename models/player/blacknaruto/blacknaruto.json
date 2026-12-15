@@ -20,11 +20,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 296,
+							"texid": 0
+						}, 
+						{
+							"polys": 930,
+							"texid": 1
+						}
+					],
 					"name": "highcount/hikaru/low_hk_ref",
 					"polys": 1226,
 					"verts": 626
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 428,
+							"texid": 0
+						}, 
+						{
+							"polys": 1200,
+							"texid": 1
+						}
+					],
 					"name": "highcount/hikaru/hk_ref",
 					"polys": 1628,
 					"verts": 850

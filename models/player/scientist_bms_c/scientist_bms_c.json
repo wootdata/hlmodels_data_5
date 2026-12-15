@@ -20,6 +20,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 376,
+							"texid": 0
+						}, 
+						{
+							"polys": 1337,
+							"texid": 1
+						}, 
+						{
+							"polys": 240,
+							"texid": 2
+						}, 
+						{
+							"polys": 32,
+							"texid": 3
+						}, 
+						{
+							"polys": 168,
+							"texid": 4
+						}, 
+						{
+							"polys": 174,
+							"texid": 5
+						}, 
+						{
+							"polys": 166,
+							"texid": 6
+						}
+					],
 					"name": "scientist_body",
 					"polys": 2493,
 					"verts": 1206
@@ -30,6 +60,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 6,
+							"texid": 7
+						}, 
+						{
+							"polys": 6,
+							"texid": 8
+						}, 
+						{
+							"polys": 1186,
+							"texid": 9
+						}, 
+						{
+							"polys": 384,
+							"texid": 10
+						}, 
+						{
+							"polys": 60,
+							"texid": 11
+						}
+					],
 					"name": "walter_head",
 					"polys": 1642,
 					"verts": 898

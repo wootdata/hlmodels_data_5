@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 779,
+							"texid": 0
+						}
+					],
 					"name": "../dmatch/lowcount/cannibal/Cannibal_Template1",
 					"polys": 779,
 					"verts": 403
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 779,
+							"texid": 0
+						}
+					],
 					"name": "../dmatch/lowcount/cannibal/Cannibal_Template1",
 					"polys": 779,
 					"verts": 403

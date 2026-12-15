@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2976,
+							"texid": 0
+						}
+					],
 					"name": "ghost",
 					"polys": 2976,
 					"verts": 1452

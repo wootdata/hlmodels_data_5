@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 850,
+							"texid": 0
+						}, 
+						{
+							"polys": 373,
+							"texid": 1
+						}, 
+						{
+							"polys": 874,
+							"texid": 2
+						}, 
+						{
+							"polys": 40,
+							"texid": 3
+						}
+					],
 					"name": "Uchiha_Itachi",
 					"polys": 2137,
 					"verts": 1101

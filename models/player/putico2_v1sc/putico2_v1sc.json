@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 348,
+							"texid": 0
+						}, 
+						{
+							"polys": 915,
+							"texid": 1
+						}
+					],
 					"name": "Yoda",
 					"polys": 1263,
 					"verts": 779

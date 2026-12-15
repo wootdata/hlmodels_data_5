@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1908,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 1908,
 					"verts": 958
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2045,
+							"texid": 0
+						}
+					],
 					"name": "op",
 					"polys": 2045,
 					"verts": 1153
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1881,
+							"texid": 1
+						}
+					],
 					"name": "hair",
 					"polys": 1881,
 					"verts": 944
@@ -50,6 +68,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1170,
+							"texid": 2
+						}, 
+						{
+							"polys": 32,
+							"texid": 3
+						}
+					],
 					"name": "head",
 					"polys": 1202,
 					"verts": 696
@@ -60,6 +88,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1734,
+							"texid": 4
+						}
+					],
 					"name": "gun",
 					"polys": 1734,
 					"verts": 985
@@ -70,6 +104,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 838,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 838,
 					"verts": 445

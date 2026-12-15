@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 78,
+							"texid": 0
+						}, 
+						{
+							"polys": 316,
+							"texid": 1
+						}
+					],
 					"name": "../dmatch/lowcount/mdl/mdl",
 					"polys": 394,
 					"verts": 206

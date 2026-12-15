@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2201,
+							"texid": 0
+						}, 
+						{
+							"polys": 444,
+							"texid": 1
+						}, 
+						{
+							"polys": 444,
+							"texid": 2
+						}
+					],
 					"name": "BA_Aru_hair",
 					"polys": 3089,
 					"verts": 1634
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2645,
+							"texid": 3
+						}
+					],
 					"name": "BA_Aru_hair_line",
 					"polys": 2645,
 					"verts": 1396
@@ -45,6 +65,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2390,
+							"texid": 1
+						}, 
+						{
+							"polys": 730,
+							"texid": 4
+						}, 
+						{
+							"polys": 90,
+							"texid": 5
+						}, 
+						{
+							"polys": 32,
+							"texid": 6
+						}
+					],
 					"name": "BA_Aru_Body",
 					"polys": 3242,
 					"verts": 1805
@@ -55,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2876,
+							"texid": 3
+						}
+					],
 					"name": "BA_Aru_Body_line",
 					"polys": 2876,
 					"verts": 1546
@@ -65,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2472,
+							"texid": 1
+						}
+					],
 					"name": "BA_Aru_coat",
 					"polys": 2472,
 					"verts": 1320
@@ -75,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2472,
+							"texid": 3
+						}
+					],
 					"name": "BA_Aru_coat_line",
 					"polys": 2472,
 					"verts": 1320

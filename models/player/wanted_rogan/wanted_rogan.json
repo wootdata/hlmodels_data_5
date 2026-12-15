@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 197,
+							"texid": 0
+						}, 
+						{
+							"polys": 230,
+							"texid": 1
+						}, 
+						{
+							"polys": 466,
+							"texid": 2
+						}
+					],
 					"name": "roganblack",
 					"polys": 893,
 					"verts": 472

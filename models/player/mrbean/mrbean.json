@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 666,
+							"texid": 0
+						}, 
+						{
+							"polys": 220,
+							"texid": 1
+						}
+					],
 					"name": "mrbeangta",
 					"polys": 886,
 					"verts": 449

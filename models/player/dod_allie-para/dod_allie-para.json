@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 756,
+							"texid": 0
+						}, 
+						{
+							"polys": 44,
+							"texid": 1
+						}
+					],
 					"name": "allie-para_body",
 					"polys": 800,
 					"verts": 457
@@ -30,41 +40,59 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 204,
+							"texid": 0
+						}
+					],
 					"name": "allie-para_helmet",
 					"polys": 204,
 					"verts": 144
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 206,
+							"texid": 0
+						}
+					],
 					"name": "allie-para_helmet2",
 					"polys": 206,
 					"verts": 144
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
@@ -75,36 +103,78 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 292,
+							"texid": 2
+						}
+					],
 					"name": "allie-para_head0",
 					"polys": 292,
 					"verts": 160
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 292,
+							"texid": 3
+						}
+					],
 					"name": "allie-para_head1",
 					"polys": 292,
 					"verts": 160
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 292,
+							"texid": 4
+						}
+					],
 					"name": "allie-para_head2",
 					"polys": 292,
 					"verts": 160
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 292,
+							"texid": 5
+						}
+					],
 					"name": "allie-para_head3",
 					"polys": 292,
 					"verts": 160
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 292,
+							"texid": 6
+						}
+					],
 					"name": "allie-para_head4",
 					"polys": 292,
 					"verts": 160
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 292,
+							"texid": 7
+						}
+					],
 					"name": "allie-para_head5",
 					"polys": 292,
 					"verts": 160
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 292,
+							"texid": 8
+						}
+					],
 					"name": "allie-para_head6",
 					"polys": 292,
 					"verts": 160
@@ -115,41 +185,84 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 92,
+							"texid": 0
+						}
+					],
 					"name": "tommygear",
 					"polys": 92,
 					"verts": 52
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 91,
+							"texid": 0
+						}
+					],
 					"name": "springgear",
 					"polys": 91,
 					"verts": 58
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 135,
+							"texid": 0
+						}
+					],
 					"name": "garandgear",
 					"polys": 135,
 					"verts": 82
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 179,
+							"texid": 0
+						}
+					],
 					"name": "mggear",
 					"polys": 179,
 					"verts": 110
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 122,
+							"texid": 0
+						}
+					],
 					"name": "bargear",
 					"polys": 122,
 					"verts": 74
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 100,
+							"texid": 0
+						}
+					],
 					"name": "carbgear",
 					"polys": 100,
 					"verts": 60
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 92,
+							"texid": 0
+						}
+					],
 					"name": "greasegear",
 					"polys": 92,
 					"verts": 52
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
@@ -160,11 +273,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 355,
+							"texid": 9
+						}
+					],
 					"name": "allie-para_jumpgear",
 					"polys": 355,
 					"verts": 206

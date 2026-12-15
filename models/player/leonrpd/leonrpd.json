@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 955,
+							"texid": 0
+						}, 
+						{
+							"polys": 682,
+							"texid": 1
+						}
+					],
 					"name": "head",
 					"polys": 1637,
 					"verts": 1007
@@ -30,6 +40,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 632,
+							"texid": 2
+						}, 
+						{
+							"polys": 1266,
+							"texid": 3
+						}, 
+						{
+							"polys": 78,
+							"texid": 4
+						}
+					],
 					"name": "torso",
 					"polys": 1976,
 					"verts": 1063
@@ -40,6 +64,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 348,
+							"texid": 5
+						}, 
+						{
+							"polys": 629,
+							"texid": 6
+						}, 
+						{
+							"polys": 78,
+							"texid": 4
+						}, 
+						{
+							"polys": 568,
+							"texid": 7
+						}
+					],
 					"name": "legs",
 					"polys": 1623,
 					"verts": 954

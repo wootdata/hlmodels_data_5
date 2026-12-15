@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2272,
+							"texid": 0
+						}
+					],
 					"name": "Cadence1",
 					"polys": 2272,
 					"verts": 1189
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1753,
+							"texid": 0
+						}
+					],
 					"name": "Cadence2",
 					"polys": 1753,
 					"verts": 882
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 706,
+							"texid": 0
+						}
+					],
 					"name": "Cadence3",
 					"polys": 706,
 					"verts": 362

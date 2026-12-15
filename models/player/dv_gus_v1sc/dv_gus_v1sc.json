@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 366,
+							"texid": 0
+						}, 
+						{
+							"polys": 118,
+							"texid": 1
+						}, 
+						{
+							"polys": 84,
+							"texid": 2
+						}
+					],
 					"name": "dm_gus_reference",
 					"polys": 568,
 					"verts": 301

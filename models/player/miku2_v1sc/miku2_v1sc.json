@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 8,
+							"texid": 0
+						}, 
+						{
+							"polys": 2525,
+							"texid": 1
+						}
+					],
 					"name": "body1",
 					"polys": 2533,
 					"verts": 1181
@@ -30,6 +40,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 332,
+							"texid": 2
+						}
+					],
 					"name": "body2",
 					"polys": 332,
 					"verts": 208
@@ -40,6 +56,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3180,
+							"texid": 2
+						}
+					],
 					"name": "body3",
 					"polys": 3180,
 					"verts": 1935
@@ -50,6 +72,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1182,
+							"texid": 3
+						}
+					],
 					"name": "hair1",
 					"polys": 1182,
 					"verts": 615
@@ -60,6 +88,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 986,
+							"texid": 3
+						}
+					],
 					"name": "hair2",
 					"polys": 986,
 					"verts": 504
@@ -70,6 +104,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 712,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 712,
 					"verts": 384
@@ -80,6 +120,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1264,
+							"texid": 2
+						}
+					],
 					"name": "head",
 					"polys": 1264,
 					"verts": 643
@@ -90,6 +136,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 382,
+							"texid": 1
+						}
+					],
 					"name": "op1",
 					"polys": 382,
 					"verts": 265
@@ -100,6 +152,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 560,
+							"texid": 0
+						}
+					],
 					"name": "op2",
 					"polys": 560,
 					"verts": 293
@@ -110,6 +168,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 24,
+							"texid": 0
+						}, 
+						{
+							"polys": 557,
+							"texid": 1
+						}
+					],
 					"name": "op3",
 					"polys": 581,
 					"verts": 274

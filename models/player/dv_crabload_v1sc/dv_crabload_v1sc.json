@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 484,
+							"texid": 1
+						}, 
+						{
+							"polys": 186,
+							"texid": 2
+						}, 
+						{
+							"polys": 178,
+							"texid": 3
+						}, 
+						{
+							"polys": 164,
+							"texid": 4
+						}, 
+						{
+							"polys": 575,
+							"texid": 5
+						}, 
+						{
+							"polys": 452,
+							"texid": 6
+						}, 
+						{
+							"polys": 26,
+							"texid": 7
+						}, 
+						{
+							"polys": 26,
+							"texid": 0
+						}
+					],
 					"name": "dm_crabload_reference",
 					"polys": 2091,
 					"verts": 1166

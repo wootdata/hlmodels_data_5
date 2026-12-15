@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 693,
+							"texid": 0
+						}
+					],
 					"name": "lobo",
 					"polys": 693,
 					"verts": 362

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2544,
+							"texid": 0
+						}, 
+						{
+							"polys": 10,
+							"texid": 1
+						}
+					],
 					"name": "smbody",
 					"polys": 2554,
 					"verts": 1446

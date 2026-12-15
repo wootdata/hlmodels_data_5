@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 797,
+							"texid": 0
+						}, 
+						{
+							"polys": 381,
+							"texid": 1
+						}, 
+						{
+							"polys": 68,
+							"texid": 2
+						}
+					],
 					"name": "vizcarraBody",
 					"polys": 1246,
 					"verts": 691
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 3
+						}
+					],
 					"name": "hands",
 					"polys": 448,
 					"verts": 226
@@ -45,6 +65,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1200,
+							"texid": 4
+						}, 
+						{
+							"polys": 100,
+							"texid": 5
+						}, 
+						{
+							"polys": 152,
+							"texid": 6
+						}, 
+						{
+							"polys": 563,
+							"texid": 7
+						}
+					],
 					"name": "VizcarraHead",
 					"polys": 2015,
 					"verts": 1112
@@ -55,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 68,
+							"texid": 8
+						}
+					],
 					"name": "glass",
 					"polys": 68,
 					"verts": 38

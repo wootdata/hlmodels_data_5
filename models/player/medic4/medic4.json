@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1448,
+							"texid": 0
+						}
+					],
 					"name": "grunt(reference)",
 					"polys": 1448,
 					"verts": 806
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 516,
+							"texid": 1
+						}
+					],
 					"name": "bodyy",
 					"polys": 516,
 					"verts": 302
@@ -40,11 +52,55 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 60,
+							"texid": 2
+						}, 
+						{
+							"polys": 498,
+							"texid": 3
+						}, 
+						{
+							"polys": 454,
+							"texid": 4
+						}, 
+						{
+							"polys": 1031,
+							"texid": 5
+						}, 
+						{
+							"polys": 12,
+							"texid": 6
+						}
+					],
 					"name": "Medic_OpFor",
 					"polys": 2055,
 					"verts": 1084
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 60,
+							"texid": 2
+						}, 
+						{
+							"polys": 498,
+							"texid": 3
+						}, 
+						{
+							"polys": 454,
+							"texid": 4
+						}, 
+						{
+							"polys": 1031,
+							"texid": 5
+						}, 
+						{
+							"polys": 12,
+							"texid": 6
+						}
+					],
 					"name": "Medic_OpFor",
 					"polys": 2055,
 					"verts": 1084

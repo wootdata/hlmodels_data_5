@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1474,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 1474,
 					"verts": 780
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 990,
+							"texid": 0
+						}
+					],
 					"name": "amy",
 					"polys": 990,
 					"verts": 504
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 232,
+							"texid": 1
+						}
+					],
 					"name": "face",
 					"polys": 232,
 					"verts": 132
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 482,
+							"texid": 1
+						}
+					],
 					"name": "hear",
 					"polys": 482,
 					"verts": 339
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 228,
+							"texid": 1
+						}
+					],
 					"name": "wing",
 					"polys": 228,
 					"verts": 142
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 291,
+							"texid": 1
+						}
+					],
 					"name": "cab",
 					"polys": 291,
 					"verts": 153
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 822,
+							"texid": 1
+						}
+					],
 					"name": "dress",
 					"polys": 822,
 					"verts": 489
@@ -95,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 76,
+							"texid": 1
+						}
+					],
 					"name": "ribon",
 					"polys": 76,
 					"verts": 40

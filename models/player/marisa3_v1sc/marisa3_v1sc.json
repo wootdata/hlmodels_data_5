@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1795,
+							"texid": 0
+						}
+					],
 					"name": "fuck1",
 					"polys": 1795,
 					"verts": 1003
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1788,
+							"texid": 0
+						}
+					],
 					"name": "fuck2",
 					"polys": 1788,
 					"verts": 1128

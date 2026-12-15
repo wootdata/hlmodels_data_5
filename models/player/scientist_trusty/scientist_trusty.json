@@ -20,6 +20,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 166,
+							"texid": 0
+						}, 
+						{
+							"polys": 32,
+							"texid": 1
+						}, 
+						{
+							"polys": 376,
+							"texid": 2
+						}, 
+						{
+							"polys": 702,
+							"texid": 3
+						}, 
+						{
+							"polys": 80,
+							"texid": 4
+						}, 
+						{
+							"polys": 164,
+							"texid": 5
+						}
+					],
 					"name": "torso",
 					"polys": 1520,
 					"verts": 791
@@ -30,6 +56,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 450,
+							"texid": 3
+						}, 
+						{
+							"polys": 418,
+							"texid": 5
+						}
+					],
 					"name": "legs",
 					"polys": 868,
 					"verts": 405
@@ -40,6 +76,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 218,
+							"texid": 6
+						}, 
+						{
+							"polys": 997,
+							"texid": 7
+						}, 
+						{
+							"polys": 28,
+							"texid": 8
+						}, 
+						{
+							"polys": 96,
+							"texid": 9
+						}, 
+						{
+							"polys": 209,
+							"texid": 10
+						}, 
+						{
+							"polys": 93,
+							"texid": 11
+						}, 
+						{
+							"polys": 94,
+							"texid": 12
+						}
+					],
 					"name": "head",
 					"polys": 1735,
 					"verts": 951
@@ -50,6 +116,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1650,
+							"texid": 13
+						}
+					],
 					"name": "lamarr",
 					"polys": 1650,
 					"verts": 878

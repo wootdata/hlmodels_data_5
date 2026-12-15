@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1604,
+							"texid": 0
+						}
+					],
 					"name": "negman",
 					"polys": 1604,
 					"verts": 798
@@ -35,6 +41,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 168,
+							"texid": 1
+						}, 
+						{
+							"polys": 32,
+							"texid": 2
+						}, 
+						{
+							"polys": 352,
+							"texid": 0
+						}, 
+						{
+							"polys": 144,
+							"texid": 3
+						}
+					],
 					"name": "face",
 					"polys": 696,
 					"verts": 427

@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 340,
+							"texid": 0
+						}, 
+						{
+							"polys": 204,
+							"texid": 1
+						}, 
+						{
+							"polys": 280,
+							"texid": 2
+						}, 
+						{
+							"polys": 84,
+							"texid": 3
+						}
+					],
 					"name": "paper_mario",
 					"polys": 908,
 					"verts": 440

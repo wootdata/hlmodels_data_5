@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2900,
+							"texid": 0
+						}
+					],
 					"name": "1",
 					"polys": 2900,
 					"verts": 1573
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2496,
+							"texid": 1
+						}
+					],
 					"name": "2",
 					"polys": 2496,
 					"verts": 1334
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 668,
+							"texid": 2
+						}, 
+						{
+							"polys": 1628,
+							"texid": 3
+						}
+					],
 					"name": "3",
 					"polys": 2296,
 					"verts": 1219
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3556,
+							"texid": 4
+						}
+					],
 					"name": "4",
 					"polys": 3556,
 					"verts": 1874
@@ -65,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2287,
+							"texid": 1
+						}
+					],
 					"name": "52",
 					"polys": 2287,
 					"verts": 1355
@@ -75,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2585,
+							"texid": 1
+						}
+					],
 					"name": "53",
 					"polys": 2585,
 					"verts": 1467
@@ -85,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1122,
+							"texid": 1
+						}
+					],
 					"name": "bomb",
 					"polys": 1122,
 					"verts": 652

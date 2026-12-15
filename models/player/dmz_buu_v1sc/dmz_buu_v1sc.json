@@ -25,11 +25,55 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 188,
+							"texid": 0
+						}, 
+						{
+							"polys": 84,
+							"texid": 1
+						}, 
+						{
+							"polys": 266,
+							"texid": 2
+						}, 
+						{
+							"polys": 334,
+							"texid": 3
+						}, 
+						{
+							"polys": 109,
+							"texid": 4
+						}
+					],
 					"name": "buu",
 					"polys": 981,
 					"verts": 519
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 188,
+							"texid": 0
+						}, 
+						{
+							"polys": 1065,
+							"texid": 1
+						}, 
+						{
+							"polys": 266,
+							"texid": 2
+						}, 
+						{
+							"polys": 334,
+							"texid": 3
+						}, 
+						{
+							"polys": 109,
+							"texid": 4
+						}
+					],
 					"name": "buuhigh",
 					"polys": 1962,
 					"verts": 1038

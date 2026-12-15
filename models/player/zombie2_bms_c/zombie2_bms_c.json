@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 606,
+							"texid": 0
+						}, 
+						{
+							"polys": 1159,
+							"texid": 1
+						}
+					],
 					"name": "zombie",
 					"polys": 1765,
 					"verts": 910
@@ -30,6 +40,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 582,
+							"texid": 2
+						}
+					],
 					"name": "head",
 					"polys": 582,
 					"verts": 334

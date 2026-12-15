@@ -20,11 +20,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 538,
+							"texid": 0
+						}, 
+						{
+							"polys": 419,
+							"texid": 1
+						}
+					],
 					"name": "../dmatch/zombie/ZOM_Template_Biped1",
 					"polys": 957,
 					"verts": 266
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 538,
+							"texid": 0
+						}, 
+						{
+							"polys": 419,
+							"texid": 1
+						}
+					],
 					"name": "../dmatch/zombie/ZOM_Template_Biped1",
 					"polys": 957,
 					"verts": 266

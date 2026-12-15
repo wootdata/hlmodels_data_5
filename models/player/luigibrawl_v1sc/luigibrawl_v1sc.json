@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1056,
+							"texid": 0
+						}, 
+						{
+							"polys": 56,
+							"texid": 1
+						}, 
+						{
+							"polys": 1318,
+							"texid": 2
+						}, 
+						{
+							"polys": 36,
+							"texid": 3
+						}
+					],
 					"name": "LuigiBrawl1",
 					"polys": 2466,
 					"verts": 1351
@@ -30,6 +48,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2672,
+							"texid": 0
+						}
+					],
 					"name": "LuigiBrawl2",
 					"polys": 2672,
 					"verts": 1433
@@ -40,6 +64,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1532,
+							"texid": 0
+						}
+					],
 					"name": "LuigiBrawl3",
 					"polys": 1532,
 					"verts": 828

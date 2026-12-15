@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 697,
+							"texid": 0
+						}, 
+						{
+							"polys": 330,
+							"texid": 1
+						}
+					],
 					"name": "badger",
 					"polys": 1027,
 					"verts": 581

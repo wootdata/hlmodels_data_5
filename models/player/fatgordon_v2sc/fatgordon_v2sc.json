@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 468,
+							"texid": 0
+						}
+					],
 					"name": "ZOM_Template_Biped1",
 					"polys": 468,
 					"verts": 232
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 468,
+							"texid": 0
+						}
+					],
 					"name": "ZOM_Template_Biped1",
 					"polys": 468,
 					"verts": 232

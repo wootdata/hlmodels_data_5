@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3242,
+							"texid": 0
+						}
+					],
 					"name": "idol",
 					"polys": 3242,
 					"verts": 1842

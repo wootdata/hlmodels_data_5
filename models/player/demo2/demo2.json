@@ -25,6 +25,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 464,
+							"texid": 0
+						}, 
+						{
+							"polys": 116,
+							"texid": 1
+						}, 
+						{
+							"polys": 610,
+							"texid": 2
+						}, 
+						{
+							"polys": 516,
+							"texid": 3
+						}, 
+						{
+							"polys": 52,
+							"texid": 4
+						}, 
+						{
+							"polys": 118,
+							"texid": 5
+						}, 
+						{
+							"polys": 182,
+							"texid": 6
+						}, 
+						{
+							"polys": 52,
+							"texid": 7
+						}
+					],
 					"name": "raptor",
 					"polys": 2110,
 					"verts": 1130

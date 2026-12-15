@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1570,
+							"texid": 0
+						}, 
+						{
+							"polys": 709,
+							"texid": 1
+						}, 
+						{
+							"polys": 28,
+							"texid": 2
+						}, 
+						{
+							"polys": 839,
+							"texid": 3
+						}
+					],
 					"name": "kizuna_ld",
 					"polys": 3146,
 					"verts": 1806
@@ -35,6 +53,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 426,
+							"texid": 4
+						}, 
+						{
+							"polys": 563,
+							"texid": 5
+						}
+					],
 					"name": "kizuna_ld2",
 					"polys": 989,
 					"verts": 653

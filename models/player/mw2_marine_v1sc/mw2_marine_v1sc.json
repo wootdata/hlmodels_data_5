@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1468,
+							"texid": 0
+						}, 
+						{
+							"polys": 144,
+							"texid": 1
+						}, 
+						{
+							"polys": 866,
+							"texid": 2
+						}, 
+						{
+							"polys": 60,
+							"texid": 3
+						}
+					],
 					"name": "dau2",
 					"polys": 2538,
 					"verts": 1345
@@ -35,6 +53,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2564,
+							"texid": 4
+						}
+					],
 					"name": "thantren",
 					"polys": 2564,
 					"verts": 1307
@@ -45,6 +69,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1878,
+							"texid": 5
+						}
+					],
 					"name": "thanduoi",
 					"polys": 1878,
 					"verts": 976
@@ -55,6 +85,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 18,
+							"texid": 6
+						}
+					],
 					"name": "dau2_glass",
 					"polys": 18,
 					"verts": 20

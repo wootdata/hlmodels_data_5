@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 370,
+							"texid": 0
+						}, 
+						{
+							"polys": 174,
+							"texid": 1
+						}, 
+						{
+							"polys": 174,
+							"texid": 2
+						}, 
+						{
+							"polys": 366,
+							"texid": 3
+						}, 
+						{
+							"polys": 764,
+							"texid": 4
+						}, 
+						{
+							"polys": 124,
+							"texid": 5
+						}, 
+						{
+							"polys": 287,
+							"texid": 6
+						}, 
+						{
+							"polys": 126,
+							"texid": 7
+						}, 
+						{
+							"polys": 287,
+							"texid": 8
+						}
+					],
 					"name": "legolas",
 					"polys": 2672,
 					"verts": 1433

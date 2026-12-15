@@ -20,6 +20,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 409,
+							"texid": 0
+						}, 
+						{
+							"polys": 116,
+							"texid": 1
+						}, 
+						{
+							"polys": 20,
+							"texid": 2
+						}, 
+						{
+							"polys": 34,
+							"texid": 3
+						}, 
+						{
+							"polys": 66,
+							"texid": 4
+						}
+					],
 					"name": "XHG2",
 					"polys": 645,
 					"verts": 353

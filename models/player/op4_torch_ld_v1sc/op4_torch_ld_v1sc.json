@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 197,
+							"texid": 0
+						}, 
+						{
+							"polys": 56,
+							"texid": 1
+						}, 
+						{
+							"polys": 178,
+							"texid": 2
+						}, 
+						{
+							"polys": 124,
+							"texid": 3
+						}, 
+						{
+							"polys": 182,
+							"texid": 4
+						}, 
+						{
+							"polys": 10,
+							"texid": 5
+						}, 
+						{
+							"polys": 42,
+							"texid": 6
+						}
+					],
 					"name": "OP4_Torch_Ref",
 					"polys": 789,
 					"verts": 424

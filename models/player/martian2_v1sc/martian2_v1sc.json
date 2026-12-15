@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2927,
+							"texid": 0
+						}, 
+						{
+							"polys": 911,
+							"texid": 1
+						}
+					],
 					"name": "mars",
 					"polys": 3838,
 					"verts": 1656
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 396,
+							"texid": 2
+						}
+					],
 					"name": "shlem",
 					"polys": 396,
 					"verts": 211

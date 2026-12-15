@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 887,
+							"texid": 0
+						}, 
+						{
+							"polys": 150,
+							"texid": 1
+						}, 
+						{
+							"polys": 334,
+							"texid": 2
+						}
+					],
 					"name": "ninja1",
 					"polys": 1371,
 					"verts": 779

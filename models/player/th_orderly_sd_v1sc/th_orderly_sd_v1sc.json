@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 619,
+							"texid": 0
+						}, 
+						{
+							"polys": 72,
+							"texid": 1
+						}, 
+						{
+							"polys": 376,
+							"texid": 2
+						}, 
+						{
+							"polys": 110,
+							"texid": 3
+						}, 
+						{
+							"polys": 526,
+							"texid": 4
+						}, 
+						{
+							"polys": 759,
+							"texid": 5
+						}, 
+						{
+							"polys": 60,
+							"texid": 6
+						}
+					],
 					"name": "ORDERLY_REF",
 					"polys": 2522,
 					"verts": 1332

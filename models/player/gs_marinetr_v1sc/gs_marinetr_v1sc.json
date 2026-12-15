@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2734,
+							"texid": 0
+						}
+					],
 					"name": "Manos",
 					"polys": 2734,
 					"verts": 1394
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2664,
+							"texid": 1
+						}
+					],
 					"name": "Zapatos",
 					"polys": 2664,
 					"verts": 1354
@@ -45,6 +57,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2417,
+							"texid": 0
+						}, 
+						{
+							"polys": 416,
+							"texid": 2
+						}, 
+						{
+							"polys": 112,
+							"texid": 3
+						}, 
+						{
+							"polys": 136,
+							"texid": 4
+						}, 
+						{
+							"polys": 176,
+							"texid": 5
+						}
+					],
 					"name": "Cabeza",
 					"polys": 3257,
 					"verts": 1870
@@ -55,6 +89,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 753,
+							"texid": 1
+						}, 
+						{
+							"polys": 1718,
+							"texid": 0
+						}, 
+						{
+							"polys": 145,
+							"texid": 4
+						}, 
+						{
+							"polys": 579,
+							"texid": 5
+						}
+					],
 					"name": "Cuerpo",
 					"polys": 3195,
 					"verts": 1687

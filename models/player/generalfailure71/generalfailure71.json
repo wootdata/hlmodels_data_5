@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 810,
+							"texid": 0
+						}
+					],
 					"name": "../dmatch/lowcount/Marvin/Marvin",
 					"polys": 810,
 					"verts": 473

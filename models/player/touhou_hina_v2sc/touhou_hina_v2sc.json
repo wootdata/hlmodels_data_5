@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 264,
+							"texid": 0
+						}, 
+						{
+							"polys": 2092,
+							"texid": 1
+						}
+					],
 					"name": "hina_torso2",
 					"polys": 2356,
 					"verts": 1102
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1728,
+							"texid": 0
+						}
+					],
 					"name": "hina_head",
 					"polys": 1728,
 					"verts": 959
@@ -45,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 496,
+							"texid": 1
+						}, 
+						{
+							"polys": 1076,
+							"texid": 0
+						}
+					],
 					"name": "hina_ribbon",
 					"polys": 1572,
 					"verts": 821
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 484,
+							"texid": 1
+						}
+					],
 					"name": "hina_skirt",
 					"polys": 484,
 					"verts": 285
@@ -65,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 860,
+							"texid": 1
+						}
+					],
 					"name": "hina_legs",
 					"polys": 860,
 					"verts": 491
